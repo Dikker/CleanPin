@@ -1,0 +1,9 @@
+{
+  "name": "LitterWatch PH",
+  "description": "A community-driven trash mapping application for the Philippines, promoting SDG 11: Sustainable Cities and Communities. Users can report trash hotspots with images, pinpoint locations on a map, and stay updated with environmental news.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
